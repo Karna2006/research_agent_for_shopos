@@ -9,8 +9,8 @@ An 8-agent AI pipeline that audits any D2C ecommerce brand in ~3 minutes. Paste 
 ## Quick Demo (< 5 minutes)
 
 ```bash
-git clone <repo-url>
-cd shopos-agent
+git clone https://github.com/Karna2006/research_agent_for_shopos.git
+cd research_agent_for_shopos
 
 # Create your env file
 cp .env.example .env
